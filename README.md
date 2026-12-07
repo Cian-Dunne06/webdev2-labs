@@ -3,7 +3,7 @@
 Coursework repo for the Website Development 2 module, covers weekly labs
 and the main assignment.
 
-## Assignment: City Data Manager
+## Assignment: Cities of the World
 
 A CRUD web application for managing city data objects — create, delete, filter and
 search — built with HTML, CSS and JavaScript, using Fomantic UI components
@@ -11,6 +11,7 @@ search — built with HTML, CSS and JavaScript, using Fomantic UI components
 
 **Live demo:** https://20117160-webdev2-labs.netlify.app/assignment/  
 **Code:** [`/Assignment`](./Assignment)
+![Cities of the World data page](Assignment/screenshot.png)
 
 ## Built with
 
