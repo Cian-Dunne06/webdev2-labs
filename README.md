@@ -3,6 +3,8 @@
 Coursework repo for the Website Development 2 module, covers weekly labs
 and the main assignment.
 
+Labs: https://20117160-webdev2-labs.netlify.app/
+
 ## Assignment: Cities of the World
 
 A CRUD web application for managing city data objects — create, delete, filter and
