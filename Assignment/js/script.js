@@ -1,7 +1,7 @@
-//AI used for this if loop, JavaScript was breaking and I couldn't figure out why.
-//Turns out the JS wasn't sure which page it was applying the code to so this just clarifies it.
-//I moved the rest of the JS to script tags in their own html page to avoid this. This would have been messy to move so I left it.
-const dataPage = document.querySelector("#cards");
+// Only run on the data page. On pages without #cards, querySelector returns
+// null and the code below would throw a TypeError.
+// (An AI tool helped me find the cause of this error during development.)
+// JavaScript for the other pages is in script tags in their own HTML files.const dataPage = document.querySelector("#cards");
 if (dataPage) {
 
     const makeSelect = document.querySelector("#makeSelect");
